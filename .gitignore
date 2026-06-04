@@ -1,0 +1,24 @@
+# Raw data files — large binaries, not for version control
+data/*.parquet
+data/*.csv
+
+# Generated CSVs — rebuilt by the pipeline
+outputs/*.csv
+
+# Trained binary model artifacts — rebuilt by running analysis.ipynb
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Secrets / environment
+.env
+
+# Force-track placeholder and safe metadata files
+!outputs/.gitkeep
+!models/feature_columns.json
