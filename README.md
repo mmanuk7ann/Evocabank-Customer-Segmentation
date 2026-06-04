@@ -1,7 +1,3 @@
-<img width="1440" height="819" alt="Screenshot 2026-06-04 at 3 24 36 PM" src="https://github.com/user-attachments/assets/d273276b-38a8-4456-9a7d-48077865c9d0" />
-<img width="1440" height="819" alt="Screenshot 2026-06-04 at 3 24 13 PM" src="https://github.com/user-attachments/assets/c73a901e-21c1-40bb-bfab-0f1b0f60f1e2" />
-<img width="1440" height="819" alt="Screenshot 2026-06-04 at 3 23 54 PM" src="https://github.com/user-attachments/assets/a4c7bcaa-20db-4ded-b3cf-927dcbf5bf72" />
-<img width="1440" height="820" alt="Screenshot 2026-06-04 at 3 23 34 PM" src="https://github.com/user-attachments/assets/563918df-2457-4782-8d42-7a9fa61a6488" />
 # Evocabank Customer Segmentation
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
@@ -110,3 +106,11 @@ Raw data files are gitignored as they contain synthetic but
 realistic banking records. The trained model artifacts in
 `models/` are included so the inference pipeline can be
 demonstrated without rerunning the full notebook.
+
+<img width="1440" height="820" alt="Screenshot 2026-06-04 at 3 23 34 PM" src="https://github.com/user-attachments/assets/563918df-2457-4782-8d42-7a9fa61a6488" />
+<img width="1440" height="819" alt="Screenshot 2026-06-04 at 3 23 54 PM" src="https://github.com/user-attachments/assets/a4c7bcaa-20db-4ded-b3cf-927dcbf5bf72" />
+<img width="1440" height="819" alt="Screenshot 2026-06-04 at 3 24 13 PM" src="https://github.com/user-attachments/assets/c73a901e-21c1-40bb-bfab-0f1b0f60f1e2" />
+<img width="1440" height="819" alt="Screenshot 2026-06-04 at 3 24 36 PM" src="https://github.com/user-attachments/assets/d273276b-38a8-4456-9a7d-48077865c9d0" />
+
+
+
